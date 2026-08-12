@@ -63,19 +63,17 @@ Registration, provider discovery, and booking flow for customers looking for a s
 Provider onboarding, verification status, and booking management.
 
 <p align="center">
-  <img width="602" height="844" alt="image" src="https://github.com/user-attachments/assets/6b35c310-404a-4013-9f48-3593362fa7cf" width="280" />
-
-  <img width="1886" height="869" alt="image" src="https://github.com/user-attachments/assets/976112f5-93fc-4fbd-87a5-e479197ece31" width="280" />
+  <img src="https://github.com/user-attachments/assets/6b35c310-404a-4013-9f48-3593362fa7cf" width="280" />
+  <img src="https://github.com/user-attachments/assets/976112f5-93fc-4fbd-87a5-e479197ece31" width="280" />
 </p>
 
 ### Admin Panel
 Manual review and approval workflow that keeps the platform verified end-to-end.
 
 <p align="center">
-  <img width="1885" height="906" alt="image" src="https://github.com/user-attachments/assets/94a29e70-1fbb-4b93-a412-54affba413df" width="280" />
-  <img width="1880" height="888" alt="image" src="https://github.com/user-attachments/assets/dbc803d6-465d-496d-9f58-cb73f14a2a0d" width="280" />
+  <img src="https://github.com/user-attachments/assets/94a29e70-1fbb-4b93-a412-54affba413df" width="280" />
+  <img src="https://github.com/user-attachments/assets/dbc803d6-465d-496d-9f58-cb73f14a2a0d" width="280" />
 </p>
-
 ---
 
 ## Built By
