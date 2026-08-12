@@ -55,7 +55,7 @@ Register → Search → See verified workers → Book → Pay → Rate
 Registration, provider discovery, and booking flow for customers looking for a service.
 
 <p align="center">
-  <img width="677" height="849" alt="image" src="https://github.com/user-attachments/assets/8668d01c-1068-4a39-a8bb-9bf5cf731f5d" />
+  <img width="677" height="849" alt="image" src="https://github.com/user-attachments/assets/8668d01c-1068-4a39-a8bb-9bf5cf731f5d" width="280"/>
   <img width="636" height="715" alt="image" src="https://github.com/user-attachments/assets/34581b9c-896a-49b8-91af-53ab74eced50" width="280"/>
 </p>
 
