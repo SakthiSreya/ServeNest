@@ -40,8 +40,8 @@ const Signup = () => {
             toast.error("Enter a valid 10-digit Indian phone number", { position: "top-center" }); return;
         }
         try {
-            await axios.post("http://localhost:5000/api/signup", { ...form, role });
-            const loginRes = await axios.post("http://localhost:5000/api/login", {
+            await axios.post("https://servenest-backend.onrender.com/api/signup", { ...form, role });
+            const loginRes = await axios.post("https://servenest-backend.onrender.com/api/login", {
                 email: form.email,
                 password: form.password
             });

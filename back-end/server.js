@@ -189,7 +189,7 @@ app.post("/api/auth/google", async (req, res) => {
 
 app.post("/api/upload", auth, upload.single("image"), (req, res) => {
   if (!req.file) return res.status(400).json({ message: "No file uploaded" });
-  const url = `http://localhost:5000/uploads/${req.file.filename}`;
+  const url = `https://servenest-backend.onrender.com/uploads/${req.file.filename}`;
   res.json({ url });
 });
 

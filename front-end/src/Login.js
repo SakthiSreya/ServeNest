@@ -21,7 +21,7 @@ const Login = () => {
     const handleSubmit = async (e) => {
         e.preventDefault();
         try {
-            const res = await axios.post("http://localhost:5000/api/login", { email, password });
+            const res = await axios.post("https://servenest-backend.onrender.com/api/login", { email, password });
             toast.success(res.data.message, { position: "top-center" });
             localStorage.setItem("token", res.data.token);
             localStorage.setItem("user", JSON.stringify(res.data.user));
@@ -33,7 +33,7 @@ const Login = () => {
 
     const handleGoogleSuccess = async (credentialResponse) => {
         try {
-            const res = await axios.post("http://localhost:5000/api/auth/google", {
+            const res = await axios.post("https://servenest-backend.onrender.com/api/auth/google", {
                 credential: credentialResponse.credential,
             });
             toast.success("Logged in with Google!", { position: "top-center" });

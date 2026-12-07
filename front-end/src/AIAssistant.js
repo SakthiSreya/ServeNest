@@ -1,7 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import './AIAssistant.css';
 
-const API_BASE = "http://localhost:5000/api";
+const API_BASE = "https://servenest-backend.onrender.com/api";
 
 const CATEGORIES = ["Plumbing", "Electrical", "Carpentry", "House Cleaning", "IT Services", "Appliance Repair", "Gardening", "Tutoring", "Other"];
 

@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import './ServiceDetailModal.css';
 
-const API_BASE = "http://localhost:5000/api";
+const API_BASE = "https://servenest-backend.onrender.com/api";
 
 // ✅ FIX 1: filled prop controls fill/stroke directly on the SVG element
 // Previously fill="currentColor" meant ALL stars looked filled
