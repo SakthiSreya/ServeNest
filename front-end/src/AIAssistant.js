@@ -3,7 +3,6 @@ import './AIAssistant.css';
 
 const API_BASE = "https://servenest-backend.onrender.com/api";
 
-const CATEGORIES = ["Plumbing", "Electrical", "Carpentry", "House Cleaning", "IT Services", "Appliance Repair", "Gardening", "Tutoring", "Other"];
 
 const SparkleIcon = () => (
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

@@ -4,7 +4,6 @@ import React, { useState, useRef } from 'react';
 import axios from 'axios';
 import { toast } from 'react-toastify';
 import './ImageUploader.css';
-import ThemeToggle from './ThemeToggle';
 
 
 const API_BASE = "https://servenest-backend.onrender.com/api";
